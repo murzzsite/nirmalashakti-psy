@@ -1,6 +1,6 @@
 const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/3A6J8TWGXU';
 // Ссылка на бота (гайд «7 ловушек»). После переноса бота на аккаунт клиента поменять только здесь.
-const BOT_LINK = 'https://t.me/trip_wire_super_bot?start=b8b2165e3f2d';
+const BOT_LINK = 'https://t.me/evgeniya_terapiya_bot';
 
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
