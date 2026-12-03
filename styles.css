@@ -207,3 +207,4 @@ summary:hover{color:var(--plum)}
 
 .mk-pill__hl{box-shadow:none!important}
 @media(max-width:899px){.scene__txt .eyebrow{display:none}.scene__stick{grid-template-rows:38% 1fr}}
+.footer__brand{line-height:1.6;margin-bottom:12px!important}
