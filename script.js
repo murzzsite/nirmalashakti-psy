@@ -189,6 +189,7 @@ const BOT_LINK = 'https://t.me/evgeniya_terapiya_bot';
       });
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
       btn.textContent = 'Отправлено';
+      if (window.ym) ym(114996162, 'reachGoal', 'lead');
       msg.textContent = 'Спасибо! Я напишу вам в ближайшее время.';
       form.reset();
     } catch (err) {
