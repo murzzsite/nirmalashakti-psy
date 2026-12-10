@@ -1,0 +1,39 @@
+{
+  "siteName": "Евгения, психолог по отношениям",
+  "siteUrl": "https://nirmalashakti.ru",
+  "lang": "ru",
+  "repo": "murzzsite/nirmalashakti-psy",
+  "ref": "3A6J8TWGXU",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи психолога об отношениях, личных границах и опоре на себя.",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Евгения",
+    "jobTitle": "",
+    "type": "Person"
+  },
+  "ctaTitle": "Хотите разобрать свою ситуацию?",
+  "ctaText": "Консультация длится 1,5 часа и проходит онлайн. Оставьте имя и удобный контакт, я напишу вам.",
+  "ctaButton": "Записаться",
+  "ctaUrl": "/#apply",
+  "disclaimer": "Статья носит информационный характер и не заменяет консультацию специалиста. Это не медицинская помощь: диагнозы не ставятся, определённый результат не обещается. Если есть угроза вашей безопасности, звоните 112.",
+  "telegramNotify": true,
+  "cadenceDays": 3,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html"
+  ],
+  "indexNowKey": "3e781c913b730d60ea32fd41e387da76",
+  "previewSecret": "638350b47b16b89d",
+  "theme": {
+    "accent": "var(--mk-accent)",
+    "bg": "var(--bg)",
+    "surface": "var(--mk-surface)",
+    "ink": "var(--ink)",
+    "soft": "var(--muted)",
+    "line": "var(--lav-line)",
+    "accent-soft": "color-mix(in srgb, var(--mk-accent) 10%, #ffffff)"
+  }
+}
