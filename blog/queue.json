@@ -3,14 +3,6 @@
   "updated": "2026-12-10",
   "awaiting": [
     {
-      "slug": "emocionalnye-kacheli-v-otnosheniyah",
-      "path": "articles/emocionalnye-kacheli-v-otnosheniyah.md",
-      "title": "Эмоциональные качели в отношениях: как заметить, что вы на них",
-      "description": "Как выглядят эмоциональные качели в отношениях, почему их трудно заметить изнутри и какие вопросы помогают увидеть то, что повторяется.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://nirmalashakti.ru/blog/preview/c159820993c5/emocionalnye-kacheli-v-otnosheniyah/"
-    },
-    {
       "slug": "lichnye-granicy-v-otnosheniyah",
       "path": "articles/lichnye-granicy-v-otnosheniyah.md",
       "title": "Личные границы в отношениях: как они стираются и как их вернуть",
@@ -20,5 +12,12 @@
     }
   ],
   "scheduled": [],
-  "published": []
+  "published": [
+    {
+      "slug": "emocionalnye-kacheli-v-otnosheniyah",
+      "title": "Эмоциональные качели в отношениях: как заметить, что вы на них",
+      "url": "https://nirmalashakti.ru/blog/emocionalnye-kacheli-v-otnosheniyah/",
+      "date": "2026-12-10"
+    }
+  ]
 }
