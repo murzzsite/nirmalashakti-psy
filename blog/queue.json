@@ -1,17 +1,14 @@
 {
   "site": "https://nirmalashakti.ru",
   "updated": "2026-12-10",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "lichnye-granicy-v-otnosheniyah",
-      "path": "articles/lichnye-granicy-v-otnosheniyah.md",
       "title": "Личные границы в отношениях: как они стираются и как их вернуть",
-      "description": "Как мелкие уступки постепенно стирают личные границы в отношениях, по каким признакам это заметить и с каких шагов начать их возвращать.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://nirmalashakti.ru/blog/preview/52f56abb26fa/lichnye-granicy-v-otnosheniyah/"
+      "date": "2026-12-13"
     }
   ],
-  "scheduled": [],
   "published": [
     {
       "slug": "emocionalnye-kacheli-v-otnosheniyah",
