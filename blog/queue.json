@@ -1,15 +1,15 @@
 {
   "site": "https://nirmalashakti.ru",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "lichnye-granicy-v-otnosheniyah",
       "title": "Личные границы в отношениях: как они стираются и как их вернуть",
+      "url": "https://nirmalashakti.ru/blog/lichnye-granicy-v-otnosheniyah/",
       "date": "2026-12-13"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "emocionalnye-kacheli-v-otnosheniyah",
       "title": "Эмоциональные качели в отношениях: как заметить, что вы на них",
