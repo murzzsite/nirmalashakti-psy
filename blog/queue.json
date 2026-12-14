@@ -1,33 +1,24 @@
 {
   "site": "https://nirmalashakti.ru",
   "updated": "2026-12-14",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "kak-vosstanovitsya-posle-rasstavaniya",
-      "path": "articles/kak-vosstanovitsya-posle-rasstavaniya.md",
       "title": "Расстались, а тянет назад: как восстановиться после болезненных отношений",
-      "description": "Почему после расставания хочется вернуться, чем заполняется пустота и что помогает пережить паузу, не повторив прежний сценарий.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://nirmalashakti.ru/blog/preview/aa383d895f5e/kak-vosstanovitsya-posle-rasstavaniya/"
+      "date": "2026-12-16"
     },
     {
       "slug": "somnevayus-v-sebe-v-otnosheniyah",
-      "path": "articles/somnevayus-v-sebe-v-otnosheniyah.md",
       "title": "«Вы всё преувеличиваете»: что делать, если в отношениях перестаёте доверять себе",
-      "description": "Почему после слов «ты слишком остро реагируешь» появляются сомнения в себе, как отличить спор от обесценивания и вернуть доверие к своим ощущениям.",
-      "reading_time": "6 мин чтения",
-      "preview_url": "https://nirmalashakti.ru/blog/preview/a072747106a7/somnevayus-v-sebe-v-otnosheniyah/"
+      "date": "2026-12-19"
     },
     {
       "slug": "tot-li-partner-ryadom",
-      "path": "articles/tot-li-partner-ryadom.md",
       "title": "Как понять, тот ли партнёр рядом: вопросы вместо гаданий",
-      "description": "Сомневаетесь в отношениях? Разберите, что происходит в обычные дни и в ссорах, отличите тревогу от близости и решите, о чём пора поговорить.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://nirmalashakti.ru/blog/preview/7948b801d305/tot-li-partner-ryadom/"
+      "date": "2026-12-22"
     }
   ],
-  "scheduled": [],
   "published": [
     {
       "slug": "lichnye-granicy-v-otnosheniyah",
