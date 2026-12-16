@@ -1,13 +1,8 @@
 {
   "site": "https://nirmalashakti.ru",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "kak-vosstanovitsya-posle-rasstavaniya",
-      "title": "Расстались, а тянет назад: как восстановиться после болезненных отношений",
-      "date": "2026-12-16"
-    },
     {
       "slug": "somnevayus-v-sebe-v-otnosheniyah",
       "title": "«Вы всё преувеличиваете»: что делать, если в отношениях перестаёте доверять себе",
@@ -20,6 +15,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "kak-vosstanovitsya-posle-rasstavaniya",
+      "title": "Расстались, а тянет назад: как восстановиться после болезненных отношений",
+      "url": "https://nirmalashakti.ru/blog/kak-vosstanovitsya-posle-rasstavaniya/",
+      "date": "2026-12-16"
+    },
     {
       "slug": "lichnye-granicy-v-otnosheniyah",
       "title": "Личные границы в отношениях: как они стираются и как их вернуть",
