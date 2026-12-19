@@ -1,13 +1,8 @@
 {
   "site": "https://nirmalashakti.ru",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "somnevayus-v-sebe-v-otnosheniyah",
-      "title": "«Вы всё преувеличиваете»: что делать, если в отношениях перестаёте доверять себе",
-      "date": "2026-12-19"
-    },
     {
       "slug": "tot-li-partner-ryadom",
       "title": "Как понять, тот ли партнёр рядом: вопросы вместо гаданий",
@@ -15,6 +10,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "somnevayus-v-sebe-v-otnosheniyah",
+      "title": "«Вы всё преувеличиваете»: что делать, если в отношениях перестаёте доверять себе",
+      "url": "https://nirmalashakti.ru/blog/somnevayus-v-sebe-v-otnosheniyah/",
+      "date": "2026-12-19"
+    },
     {
       "slug": "kak-vosstanovitsya-posle-rasstavaniya",
       "title": "Расстались, а тянет назад: как восстановиться после болезненных отношений",
