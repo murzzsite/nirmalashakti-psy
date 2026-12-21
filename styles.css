@@ -31,7 +31,7 @@ p{margin:0 0 1em;text-wrap:pretty}
 .nav{display:none;margin-left:auto;gap:26px}
 .nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
 .btn--head{margin-left:auto;padding:10px 18px;font-size:15px}
-@media(min-width:900px){.nav{display:flex}.btn--head{margin-left:0}}
+@media(min-width:1100px){.nav{display:flex}.btn--head{margin-left:0}}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:12px 22px;border:0;border-radius:999px;background:var(--plum);color:#fff;font:600 16px/1.2 var(--font-text);text-decoration:none;cursor:pointer;transition:background .2s,box-shadow .2s;text-align:center}
