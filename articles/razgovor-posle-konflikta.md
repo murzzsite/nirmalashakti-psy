@@ -4,6 +4,7 @@ description: "После ссоры хочется доказать свою п�
 slug: "razgovor-posle-konflikta"
 category: "Отношения"
 status: draft
+notified: true
 ---
 
 ## Сначала определите задачу

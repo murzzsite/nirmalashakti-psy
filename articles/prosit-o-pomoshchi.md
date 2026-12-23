@@ -4,6 +4,7 @@ description: "Иногда мы долго ждём, что близкий са�
 slug: "prosit-o-pomoshchi"
 category: "Отношения"
 status: draft
+notified: true
 ---
 
 ## В чём именно хочется помощи?

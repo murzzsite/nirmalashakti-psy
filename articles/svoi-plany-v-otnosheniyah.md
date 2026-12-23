@@ -4,6 +4,7 @@ description: "Оцените обычную неделю: сколько вре�
 slug: "svoi-plany-v-otnosheniyah"
 category: "Отношения"
 status: draft
+notified: true
 ---
 
 ## Заметьте хороший момент
