@@ -5,6 +5,7 @@ slug: "prosit-o-pomoshchi"
 category: "Отношения"
 status: approved
 notified: true
+date: 2026-12-25
 ---
 
 ## В чём именно хочется помощи?

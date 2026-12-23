@@ -1,33 +1,24 @@
 {
   "site": "https://nirmalashakti.ru",
   "updated": "2026-12-23",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "prosit-o-pomoshchi",
-      "path": "articles/prosit-o-pomoshchi.md",
       "title": "Почему трудно попросить о помощи и как сделать первый шаг",
-      "description": "Иногда мы долго ждём, что близкий сам заметит нагрузку. Почему трудно попросить о помощи и как сделать первый шаг.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://nirmalashakti.ru/blog/preview/e39a40f1ce17/prosit-o-pomoshchi/"
+      "date": "2026-12-25"
     },
     {
       "slug": "razgovor-posle-konflikta",
-      "path": "articles/razgovor-posle-konflikta.md",
       "title": "Как начать разговор после конфликта, если оба устали",
-      "description": "После ссоры хочется доказать свою правоту или добиться немедленного ответа. Как начать разговор после конфликта, если оба устали.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://nirmalashakti.ru/blog/preview/1c70a51ae8fb/razgovor-posle-konflikta/"
+      "date": "2026-12-28"
     },
     {
       "slug": "svoi-plany-v-otnosheniyah",
-      "path": "articles/svoi-plany-v-otnosheniyah.md",
       "title": "Личные интересы в паре: как сохранить время на себя",
-      "description": "Оцените обычную неделю: сколько времени уходит на совместные дела, работу, отдых и встречи по собственному выбору? Важно учитывать ваши потребности и то, как распределяются обязанности. Личные ин",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://nirmalashakti.ru/blog/preview/bd2ef83c12e1/svoi-plany-v-otnosheniyah/"
+      "date": "2026-12-31"
     }
   ],
-  "scheduled": [],
   "published": [
     {
       "slug": "tot-li-partner-ryadom",

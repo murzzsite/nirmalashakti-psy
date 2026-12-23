@@ -5,6 +5,7 @@ slug: "svoi-plany-v-otnosheniyah"
 category: "Отношения"
 status: approved
 notified: true
+date: 2026-12-31
 ---
 
 ## Заметьте хороший момент
