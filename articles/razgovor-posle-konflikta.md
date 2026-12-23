@@ -3,7 +3,7 @@ title: "Как начать разговор после конфликта, ес
 description: "После ссоры хочется доказать свою правоту или добиться немедленного ответа. Как начать разговор после конфликта, если оба устали."
 slug: "razgovor-posle-konflikta"
 category: "Отношения"
-status: draft
+status: approved
 notified: true
 ---
 
