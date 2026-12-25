@@ -3,7 +3,7 @@ title: "Почему трудно попросить о помощи и как �
 description: "Иногда мы долго ждём, что близкий сам заметит нагрузку. Почему трудно попросить о помощи и как сделать первый шаг."
 slug: "prosit-o-pomoshchi"
 category: "Отношения"
-status: approved
+status: published
 notified: true
 date: 2026-12-25
 ---

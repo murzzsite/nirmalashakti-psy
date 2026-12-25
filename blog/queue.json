@@ -1,13 +1,8 @@
 {
   "site": "https://nirmalashakti.ru",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "prosit-o-pomoshchi",
-      "title": "Почему трудно попросить о помощи и как сделать первый шаг",
-      "date": "2026-12-25"
-    },
     {
       "slug": "razgovor-posle-konflikta",
       "title": "Как начать разговор после конфликта, если оба устали",
@@ -20,6 +15,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "prosit-o-pomoshchi",
+      "title": "Почему трудно попросить о помощи и как сделать первый шаг",
+      "url": "https://nirmalashakti.ru/blog/prosit-o-pomoshchi/",
+      "date": "2026-12-25"
+    },
     {
       "slug": "tot-li-partner-ryadom",
       "title": "Как понять, тот ли партнёр рядом: вопросы вместо гаданий",
