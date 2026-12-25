@@ -1,0 +1,60 @@
+.tarot {
+  overflow-x: clip;
+  --tarot-space: clamp(52px, 8vw, 110px);
+}
+.tarot section[id] { scroll-margin-top: 85px; }
+.tarot .header__in, .tarot .wrap { max-width: 1200px; }
+.tarot-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, .7fr);
+  gap: clamp(36px, 7vw, 104px);
+  align-items: end;
+  padding-top: clamp(124px, 13vw, 182px);
+  padding-bottom: var(--tarot-space);
+}
+.tarot-intro h1 { font-size: clamp(38px, 5vw, 68px); }
+.tarot-byline { color: var(--plum); font-weight: 500; margin-bottom: 20px; }
+.tarot-intro .lead { max-width: 52ch; }
+.tarot-intro-copy { max-width: 49ch; }
+.tarot-rates {
+  background: var(--lav-soft);
+  padding: clamp(22px, 4vw, 45px);
+  border-top: 3px solid var(--plum);
+}
+.tarot-rates h2 { font-size: clamp(26px, 3vw, 38px); }
+.tarot-rates dl { margin: 22px 0 0; }
+.tarot-rates dl div {
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: baseline;
+  border-top: 1px solid var(--lav-line);
+  padding-block: 13px;
+}
+.tarot-rates dd {
+  margin: 0;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.tarot-package { color: var(--plum); font-weight: 600; }
+.tarot-process {
+  background: var(--paper);
+  border-block: 1px solid var(--lav-line);
+  padding: var(--tarot-space) 0;
+}
+.tarot-columns {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1fr);
+  gap: clamp(22px, 5vw, 74px);
+}
+.tarot-columns p { max-width: 58ch; }
+.tarot-columns p:last-child { margin-bottom: 0; }
+.tarot-questions { padding-block: var(--tarot-space); }
+.tarot-questions .faq { max-width: 760px; }
+.tarot .apply__txt .links { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+@media (max-width: 780px) {
+  .tarot-intro, .tarot-columns { grid-template-columns: minmax(0, 1fr); }
+  .tarot-break { display: none; }
+  .tarot-intro { padding-top: 105px; }
+}

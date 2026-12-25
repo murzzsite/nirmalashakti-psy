@@ -166,6 +166,8 @@ const BOT_LINK = 'https://t.me/evgeniya_terapiya_bot';
   /* ===== FORM -> CLOUDFLARE WORKER -> TELEGRAM ===== */
   const form = $('#leadForm');
   const msg = $('#formMsg');
+  const submitButton = form?.querySelector('button[type="submit"]');
+  if (submitButton) submitButton.disabled = false;
   form?.addEventListener('submit', async e => {
     e.preventDefault();
     const btn = form.querySelector('button[type="submit"]');
@@ -178,7 +180,7 @@ const BOT_LINK = 'https://t.me/evgeniya_terapiya_bot';
     if (!String(payload.name || '').trim() || !String(payload.contact || '').trim()) { msg.textContent = 'Заполните имя и контакт'; msg.classList.add('err'); return; }
     if (!payload.consent) { msg.textContent = 'Нужно согласие на обработку персональных данных'; msg.classList.add('err'); return; }
     delete payload.consent;
-    payload.source = 'Nirmalashakti, психолог - лендинг';
+    payload.source = document.body.classList.contains('tarot') ? 'Евгения, консультации с Таро' : 'Nirmalashakti, психолог - лендинг';
     btn.disabled = true;
     btn.textContent = 'Отправляем...';
     try {
