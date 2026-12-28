@@ -58,3 +58,17 @@
   .tarot-break { display: none; }
   .tarot-intro { padding-top: 105px; }
 }
+
+/* First screen in graphite with ivory text and muted gold accents. */
+.tarot-intro {
+  color: #f8f3e7;
+  background: #242526;
+  box-shadow: 0 0 0 100vmax #242526;
+  clip-path: inset(0 -100vmax);
+}
+.tarot-intro h1 { font-size: clamp(32px, 4.7vw, 66px); }
+.tarot-intro .lead { color: #ebe0ca; }
+.tarot-intro .tarot-byline { color: #d7ba82; }
+.tarot-intro .btn { background: #d7ba82; color: #242526; }
+.tarot-intro .btn:hover { background: #e6cd9e; color: #242526; }
+.tarot-intro .tarot-rates { color: var(--ink); }
