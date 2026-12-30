@@ -139,7 +139,49 @@ function loadChrome() {
 loadChrome();
 const theme = CFG.theme || {};
 
+// Use each published article’s cover unless the author supplied a separate image.
+const LINK_COVERS = {
+  "/blog/": [
+    "share-64560616f92b.png",
+    "Время для себя и отношения в паре"
+  ],
+  "/blog/razgovor-posle-konflikta/": [
+    "share-5b3df8fbede6.png",
+    "Как начать разговор после конфликта, если оба устали"
+  ],
+  "/blog/prosit-o-pomoshchi/": [
+    "share-8f05b9f67790.png",
+    "Почему трудно попросить о помощи и как сделать первый шаг"
+  ],
+  "/blog/tot-li-partner-ryadom/": [
+    "share-8a8eeb5c848d.png",
+    "Как понять, подходит ли вам партнёр"
+  ],
+  "/blog/somnevayus-v-sebe-v-otnosheniyah/": [
+    "share-96b0c676fb08.png",
+    "Когда вы перестаёте доверять себе в отношениях"
+  ],
+  "/blog/kak-vosstanovitsya-posle-rasstavaniya/": [
+    "share-111c44703a79.png",
+    "Почему после расставания тянет назад"
+  ],
+  "/blog/lichnye-granicy-v-otnosheniyah/": [
+    "share-cc294f5f1173.png",
+    "Как вернуть личные границы в отношениях"
+  ],
+  "/blog/emocionalnye-kacheli-v-otnosheniyah/": [
+    "share-fc138ce869cd.png",
+    "Как заметить эмоциональные качели в паре"
+  ],
+  "/blog/svoi-plany-v-otnosheniyah/": [
+    "share-824aba02d5e6.png",
+    "Как сохранить время на себя в отношениях"
+  ]
+};
 function page({ title, description, canonical, robots, ogImage, ogType = 'website', body, jsonld = [], bodyClass = '' }) {
+  const previewOnly = (robots || "").includes("noindex");
+  const cover = !ogImage && !previewOnly && canonical && canonical.startsWith(SITE + "/blog/")
+    ? (LINK_COVERS[canonical.slice(SITE.length)] || LINK_COVERS["/blog/"]) : null;
   return `<!DOCTYPE html>
 <html lang="${CFG.lang || 'ru'}">
 <head>
@@ -154,7 +196,10 @@ function page({ title, description, canonical, robots, ogImage, ogType = 'websit
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:locale" content="ru_RU">
-${ogImage ? `<meta property="og:image" content="${ogImage}">` : ''}
+${ogImage ? `<meta property="og:image" content="${ogImage}">` : cover ? `<meta property="og:image" content="${SITE}/images/blog-covers/${cover[0]}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(cover[1])}">` : ''}
 <link rel="alternate" type="application/rss+xml" title="${esc(CFG.siteName)} - блог" href="${SITE}/feed.xml">
 ${themeColor}
 ${headLinks}
