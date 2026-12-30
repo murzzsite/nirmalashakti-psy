@@ -1,4 +1,27 @@
 const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/3A6J8TWGXU';
+
+// Add the label of the published link, never raw visitor parameters.
+function withChecklistSource(lead) {
+  if (typeof URLSearchParams !== 'function') return lead;
+  const params = new URLSearchParams(location.search);
+  const one = key => params.getAll(key).length === 1 ? params.get(key) : '';
+  if (one('utm_campaign') !== 'start27') return lead;
+  const labels = new Map([
+    ["max_1/channel", "MAX · Магия жизни"],
+    ["max_2/channel", "MAX · КНИГИ ПО ЭЗОТЕРИКЕ И ПСИХОЛОГИИ · Библиотека"],
+    ["max_3/channel", "MAX · Тайна Судьбы · Астро"],
+    ["max_4/channel", "MAX · ЦЕННАЯ ПРОСТО ТАК · Психология самоценности"],
+    ["max_5/channel", "MAX · Смыслы жизни / Психология между строк"],
+    ["qr/offline", "QR-код"],
+    ["vk/post", "ВКонтакте"],
+    ["partner/referral", "Партнёр"],
+    ["maps/profile", "Карты"],
+    ["message/reply", "Личное сообщение"],
+    ["checklist/referral", "Памятка без метки площадки"]
+  ]);
+  const channel = labels.get(one('utm_source') + '/' + one('utm_medium'));
+  return channel ? { ...lead, 'Метка источника': channel } : lead;
+}
 // Ссылка на бота (гайд «7 ловушек»). После переноса бота на аккаунт клиента поменять только здесь.
 const BOT_LINK = 'https://t.me/evgeniya_terapiya_bot';
 
@@ -187,7 +210,7 @@ const BOT_LINK = 'https://t.me/evgeniya_terapiya_bot';
       const resp = await fetch(LEAD_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
+        body: JSON.stringify(withChecklistSource(payload)),
       });
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
       btn.textContent = 'Отправлено';
