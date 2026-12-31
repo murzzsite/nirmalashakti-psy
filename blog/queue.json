@@ -1,15 +1,15 @@
 {
   "site": "https://nirmalashakti.ru",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "svoi-plany-v-otnosheniyah",
       "title": "Личные интересы в паре: как сохранить время на себя",
+      "url": "https://nirmalashakti.ru/blog/svoi-plany-v-otnosheniyah/",
       "date": "2026-12-31"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "razgovor-posle-konflikta",
       "title": "Как начать разговор после конфликта, если оба устали",
