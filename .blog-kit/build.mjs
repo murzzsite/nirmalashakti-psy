@@ -363,7 +363,7 @@ function listStaticPage(route) {
   return !tags.some(tag => /\bname\s*=\s*['"]robots['"]/i.test(tag) &&
     /\bcontent\s*=\s*['"][^'"]*\bnoindex\b/i.test(tag));
 }
-const pages = (CFG.staticPages || ['/']).filter(listStaticPage).map(p => ({ loc: SITE + (p === '/' ? '/' : p), lastmod: TODAY, pr: p === '/' ? '1.0' : '0.5' }));
+const pages = [...new Set([...(CFG.staticPages || ['/']), '/vopros-dlya-rasklada.html'])].filter(listStaticPage).map(p => ({ loc: SITE + (p === '/' ? '/' : p), lastmod: TODAY, pr: p === '/' ? '1.0' : '0.5' }));
 const urls = [...pages, { loc: `${SITE}/blog/`, lastmod: published[0]?.date || TODAY, pr: '0.8' }, ...published.map(a => ({ loc: `${SITE}/blog/${a.slug}/`, lastmod: a.fm.updated || a.date, pr: '0.7' }))];
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod><priority>${u.pr}</priority></url>`).join('\n')}\n</urlset>\n`);
 
